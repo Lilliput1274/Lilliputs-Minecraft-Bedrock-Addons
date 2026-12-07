@@ -28,6 +28,14 @@ Dunkle Haare, pinke Augen, ein frecher Totenkopf auf dem Hoodie und jede Menge G
 
 ---
 
+## 🐉 Ancient Demon Wings – Zeit zum Abheben!
+
+Drachenflügel mit animierter Flughaut, harmonischen Bewegungen und drei wählbaren Größen (50 %, 65 %, 100 %). Die bereinigte V143 RC02 wurde im Spiel getestet. 🦇
+
+**✅ V143 RC02 – Build erfolgreich; öffentlicher Paketdownload folgt** · [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.md)
+
+---
+
 ## 🛠️ Bulk-Installer & Uninstaller – Weniger klicken, mehr spielen!
 
 Du hast mehrere Add-ons heruntergeladen und keine Lust, jedes einzeln zu importieren? Genau dafür sind diese kleinen Windows-Helfer gedacht. **Mehrere Packs in einem Rutsch installieren** – und bei Bedarf wieder gemeinsam entfernen. 📦
