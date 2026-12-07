@@ -1,49 +1,53 @@
+**🇬🇧 English** | [🇩🇪 Deutsch](README.de.md)
+
 # 🌉 Drawbridge
 
-<img src="preview.png" alt="Drawbridge – animierte Zugbrücke" width="256">
+<img src="preview.png" alt="Drawbridge – animated drawbridge" width="256">
 
-**Animierte, frei platzierbare Zugbrücken für Minecraft Bedrock Edition.**
+**Animated, freely placeable drawbridges for Minecraft Bedrock Edition.**
 
-| Eigenschaft | Stand |
+| Feature | Details |
 | --- | --- |
-| Aktuelle Version | **1.0 RC1.1** (Release Candidate) |
-| Minecraft-Packversion | **1.0.1** für BP und RP |
-| Größen | 3/5/7/9 Blöcke breit × 3/5/7/9/11/13/15/17 Blöcke lang |
-| Materialoptionen | **336** generierte Materialdefinitionen im geprüften RC-Build |
-| Steuerung | Redstone und Hebel |
-| Besonderheiten | DDUI mit Live-Suche, optionale Ketten, animiertes und begehbares Deck |
+| Current version | **1.0 RC1.1** (Release Candidate) |
+| Minecraft pack version | **1.0.1** for BP and RP |
+| Sizes | 3/5/7/9 blocks wide × 3/5/7/9/11/13/15/17 blocks long |
+| Material options | **336** generated material definitions in the verified RC build |
+| Controls | Redstone and levers |
+| Highlights | DDUI with live search, optional chains, animated walkable deck |
 
 ## ⬇️ Download
 
-### **[⬇️ Drawbridge 1.0 RC1.1 direkt herunterladen (.mcaddon)](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)**
+### **[⬇️ Download Drawbridge 1.0 RC1.1 (.mcaddon)](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)**
 
-**[Öffentliche Release-Seite mit Versionshinweisen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/drawbridge-v1.0.1-rc1.1)**
+**[Public release page and release notes](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/drawbridge-v1.0.1-rc1.1)**
 
-- **Datei:** `Drawbridge_1.0_RC1.1.mcaddon` (BP und RP in einem Paket)
-- **Version:** 1.0 RC1.1 (als *Pre-release* markiert)
+- **File:** `Drawbridge_1.0_RC1.1.mcaddon` (BP and RP in one package)
+- **Version:** 1.0 RC1.1 (marked as a *Pre-release*)
 - **Tag:** `drawbridge-v1.0.1-rc1.1`
-- **Herkunft:** erfolgreich geprüfter [Master-Build](https://github.com/Lilliput1274/MineCraft_Addons/actions/runs/45009644650)
+- **Source:** successfully verified [master build](https://github.com/Lilliput1274/MineCraft_Addons/actions/runs/45009644650)
 
-**RC1.1 enthält den im Spiel getesteten Scharnier-Fix von 0.9.134.** Das Brückenblatt sitzt bei 90° sauber am Anker. [Vorherige RC1.0 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/drawbridge-v1.0.0-rc1).\n\n**Der Download ist öffentlich.** Eine GitHub-Anmeldung ist für den Download über die Release-Seite nicht erforderlich.
+**RC1.1 includes the in-game-tested hinge fix from 0.9.134.** The bridge deck rests neatly on the anchor at 90°. [Download previous RC1.0](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/drawbridge-v1.0.0-rc1).
 
-## 🎮 Installation und Bedienung
+**The download is public.** No GitHub login is required to download from the release page.
 
-1. `Drawbridge_1.0_RC1.1.mcaddon` mit Minecraft **Bedrock Edition** öffnen.
-2. In der Welt **Behavior Pack und Resource Pack** aktivieren.
-3. Im Kreativ-Inventar den Gegenstand **„Zugbrücke herstellen“** verwenden.
-4. Im DDUI **Anker-Material**, **Kettenhalter (optional)**, **Brückenblatt-Material**, **Breite** und **Länge** wählen.
-5. **„Brücke erstellen“** anklicken, das Brücken-Item platzieren und mithilfe eines Redstone-Signals bedienen.
+## 🎮 Installation and controls
 
-**Materialauswahl:** Die drei Materialnamen stehen als separate Labels **über** ihren Auswahlbuttons. Die Suche filtert passende Materialien während der Eingabe, Materialgruppen können aufgeklappt werden. Die Ergebnisliste hat keine künstliche Seitengrenze.
+1. Open `Drawbridge_1.0_RC1.1.mcaddon` with Minecraft **Bedrock Edition**.
+2. Activate both the **Behavior Pack and Resource Pack** in your world.
+3. Use the drawbridge crafting item in the Creative inventory (German label: “Zugbrücke herstellen”).
+4. In the DDUI, select the anchor material, chain holder (optional), bridge deck material, width and length.
+5. Select the create bridge button (“Brücke erstellen” in German), place the bridge item and operate it using a redstone signal.
 
-**Optionale Ketten:** Die Brücke funktioniert auch ohne Kettenhalter. Bei verwendeten Kettenhaltern muss ihre Platzierung geometrisch zur Brücke passen.
+**Material selection:** The three material names appear as separate labels above their selection buttons. Search filters matching materials as you type, and material groups can be expanded. The results list has no artificial page limit.
 
-**Wichtig:** Diese Version ist ein **Release Candidate**. Vor Tests und Updates in bestehenden Welten bitte ein Backup anlegen.
+**Optional chains:** The bridge works without chain holders. If used, their placement must match the bridge geometry.
 
-## 📚 Vollständige Anleitung
+**Important:** This version is a **Release Candidate**. Back up existing worlds before testing or updating.
 
-[**Ausführliche Drawbridge-Dokumentation**](https://github.com/Lilliput1274/MineCraft_Addons/blob/master/Drawbridge/README.md) – mit Kettenhöhe, Redstone, Kollisionsschutz, Debug-Befehlen und Problemlösung.
+## 📚 Full guide
 
-[Quellstand von 1.0 RC1.1](https://github.com/Lilliput1274/MineCraft_Addons/tree/master/Drawbridge)
+[**Detailed Drawbridge documentation**](https://github.com/Lilliput1274/MineCraft_Addons/blob/master/Drawbridge/README.md) – chain height, redstone, collision protection, debug commands and troubleshooting.
 
-[⬅️ Zurück zur Add-on-Sammlung](../../README.md)
+[Source for 1.0 RC1.1](https://github.com/Lilliput1274/MineCraft_Addons/tree/master/Drawbridge)
+
+[⬅️ Back to the add-on collection](../../README.md)
