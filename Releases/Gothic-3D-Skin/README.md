@@ -1,15 +1,17 @@
 # Gothic 3D Skin
 
+![Gothic 3D Skin](pack_icon.png)
+
 **v0.3.62 RC02 – Minecraft Bedrock Edition**
 
-[Download MCPACK](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack) · [Release](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/gothic-3d-skin-v0.3.62-rc02)
+Dunkles Gothic-Outfit mit Totenkopf-Hoodie, langen animierten Haaren, pinken Augen und Lederstiefeln.
 
-- 17 Bones, 86 Cubes, 1024×1024-Textur.
-- Animierte mehrlagige Haare, Dutts, Pferdeschwanz und Gothic-Outfit.
-- Installation, Darstellung und Haaranimationen im Spiel bestätigt.
+## ⬇️ Download
+
+**[Gothic 3D Skin RC02 (.mcpack)](https://github.com/Lilliput1274/MineCraft_Addons/releases/download/Gothic_3D_Skin_v0.3.62_RC02/Gothic_3D_Skin_v0.3.62.mcpack)**
 
 ## Installation
 
-MCPACK mit Minecraft Bedrock öffnen und das Resource Pack in der gewünschten Welt aktivieren. Kein Dressing-Room-Skin. Vor Updates Weltsicherung empfohlen.
+MCPACK mit Minecraft Bedrock öffnen und das Resource Pack in der gewünschten Welt aktivieren.
 
-[Zurück zur Sammlung](../../README.md)
+[⬅️ Zurück zur Sammlung](../../README.md)
