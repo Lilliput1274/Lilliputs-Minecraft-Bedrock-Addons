@@ -15,7 +15,21 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          curl --fail --location --retry 3 'https://github.com/Lilliput1274/MineCraft_Addons/releases/download/Gothic_3D_Skin_v0.3.62_RC02/Gothic_3D_Skin_v0.3.62.mcpack' -o 'Gothic_3D_Skin_v0.3.62.mcpack'
+          python3 - <<'PY'
+          from urllib.request import urlopen
+          from zipfile import ZipFile
+          from io import BytesIO
+          from pathlib import Path
+          import hashlib
+          with urlopen("https://sdmntprukwest.oaiusercontent.com/files/00000000-da28-8243-8ed9-cfa60663b0aa/raw?se=2026-12-07T08%3A32%3A46Z&sp=r&sv=2026-06-06&sr=b&scid=472ef454-e3b3-518c-a3e1-c7e7fb05f979&skoid=b32d65cd-c8f1-46fb-90df-c208671889d4&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-07T04%3A11%3A11Z&ske=2026-12-08T04%3A11%3A11Z&sks=b&skv=2026-06-06&sig=GuvxGXa5IV5G2iJvBxJvieB4mmwHELPy2PgtyxSw8qY%3D", timeout=90) as response:
+              data = response.read()
+          with ZipFile(BytesIO(data)) as archive:
+              name = 'Gothic_3D_Skin_v0.3.62.mcpack'
+              assert archive.testzip() is None
+              pack = archive.read(name)
+              assert hashlib.sha256(pack).hexdigest() == '21556552615a5e3a18d28c43e5edc1f464cb1c11616090e09cf69ccc9b29428f'
+              Path(name).write_bytes(pack)
+          PY
           python3 -c "import zipfile,json; z=zipfile.ZipFile('Gothic_3D_Skin_v0.3.62.mcpack'); assert z.testzip() is None; assert json.loads(z.read('manifest.json'))['header']['version']==[0,3,62]"
           if gh release view 'gothic-3d-skin-v0.3.62-rc02' --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release upload 'gothic-3d-skin-v0.3.62-rc02' 'Gothic_3D_Skin_v0.3.62.mcpack' --repo "$GITHUB_REPOSITORY" --clobber
