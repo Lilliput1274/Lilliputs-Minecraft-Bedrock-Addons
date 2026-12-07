@@ -8,7 +8,7 @@ Dunkles Gothic-Outfit mit Totenkopf-Hoodie, langen animierten Haaren, pinken Aug
 
 ## ⬇️ Download
 
-**[Gothic 3D Skin RC02 (.mcpack)](https://github.com/Lilliput1274/MineCraft_Addons/releases/download/Gothic_3D_Skin_v0.3.62_RC02/Gothic_3D_Skin_v0.3.62.mcpack)**
+**[Gothic 3D Skin RC02 (.mcpack)](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack)**
 
 ## Installation
 
