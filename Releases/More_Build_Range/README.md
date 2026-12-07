@@ -1,23 +1,25 @@
+**🇬🇧 English** | [🇩🇪 Deutsch](README.de.md)
+
 # 📏 More_Build_Range
 
-**Erweiterte Baureichweite für Minecraft Bedrock Edition.**
+**Extended building reach for Minecraft Bedrock Edition.**
 
-More_Build_Range ist ein eigenständiges Behavior Pack. Die Reichweite wird über Script-Events konfiguriert.
+More_Build_Range is a standalone Behavior Pack. Reach is configured through script events.
 
-## Entwicklungsstand
+## Development status
 
-**Version 1.5.0 – noch keine öffentliche Release-Freigabe.**
+**Version 1.5.0 – not yet approved for public release.**
 
-Laut aktueller Projekt-Dokumentation ist Version 1.5.0 in Entwicklung und basiert auf 1.4.4. Ein fertiges, hier zum Download angebotenes Release wird **erst nach erfolgreichem Test und Freigabe** ergänzt.
+According to the current project documentation, version 1.5.0 is in development and based on 1.4.4. A downloadable release will be added here **only after successful testing and approval**.
 
-| Funktion | Aktueller Entwicklungsstand |
+| Feature | Current development status |
 | --- | --- |
-| Standardreichweite | 20 Blöcke |
-| Einstellbarer Bereich | 6 bis 250 Blöcke |
-| Fernabbau | Standardmäßig aus; per Befehl aktivierbar |
-| Fortlaufendes Platzieren bei gehaltener Maustaste | Noch nicht umgesetzt |
+| Default reach | 20 blocks |
+| Adjustable range | 6 to 250 blocks |
+| Remote breaking | Off by default; can be enabled by command |
+| Continuous placement while holding the mouse button | Not yet implemented |
 
-## Steuerbefehle
+## Commands
 
 ```mcfunction
 /scriptevent buildrange:help
@@ -31,10 +33,10 @@ Laut aktueller Projekt-Dokumentation ist Version 1.5.0 in Entwicklung und basier
 
 ## ⬇️ Download
 
-[Nach veröffentlichten More_Build_Range-Releases suchen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases?q=more-build-range&expanded=true)
+[Search published More_Build_Range releases](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases?q=more-build-range&expanded=true)
 
-**Derzeit kein freigegebener Download in dieser Sammlung.** Wir werden hier nach der Freigabe die passende `.mcpack`-Datei, Versionshinweise und einen direkten Downloadlink anbieten.
+**No approved download is currently available in this collection.** After approval, the corresponding `.mcpack` file, release notes and direct download link will be provided here.
 
-[Projekt-Dokumentation im Entwicklungsrepository](https://github.com/Lilliput1274/MineCraft_Addons/blob/dev/More_Build_Range/README.md)
+[Project documentation in the development repository](https://github.com/Lilliput1274/MineCraft_Addons/blob/dev/More_Build_Range/README.md)
 
-[⬅️ Zurück zur Add-on-Sammlung](../../README.md)
+[⬅️ Back to the add-on collection](../../README.md)
