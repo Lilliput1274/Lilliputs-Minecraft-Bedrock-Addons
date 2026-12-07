@@ -32,6 +32,8 @@ Dunkle Haare, pinke Augen, ein frecher Totenkopf auf dem Hoodie und jede Menge G
 
 Drachenflügel mit animierter Flughaut, harmonischen Bewegungen und drei wählbaren Größen (50 %, 65 %, 100 %). Die bereinigte V143 RC02 wurde im Spiel getestet. 🦇
 
+<img src="./Releases/Ancient_Demon_Wings/pack_icon.png" alt="Ancient Demon Wings" width="256">
+
 **✅ V143 RC02 – Build erfolgreich; öffentlicher Paketdownload folgt** · [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.md)
 
 ---
