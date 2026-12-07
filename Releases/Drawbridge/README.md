@@ -1,5 +1,7 @@
 # 🌉 Drawbridge
 
+<img src="preview.png" alt="Drawbridge – animierte Zugbrücke" width="256">
+
 **Animierte, frei platzierbare Zugbrücken für Minecraft Bedrock Edition.**
 
 | Eigenschaft | Stand |

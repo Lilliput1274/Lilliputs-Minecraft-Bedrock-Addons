@@ -12,6 +12,8 @@ Willkommen in meiner kleinen Minecraft-Werkstatt! Hier findest du Add-ons, die d
 
 Eine Zugbrücke ist doch viel cooler als eine gewöhnliche Tür! Errichte eine Brücke ganz nach deinem Geschmack, wähle passende Materialien und bewege sie per Redstone. Ob kleines Burgtor oder imposanter Eingang: **Hier wird aus einer Mauer eine Festung.** 🏰
 
+<img src="./Releases/Drawbridge/preview.png" alt="Drawbridge – animierte Zugbrücke" width="256">
+
 **[⬇️ Drawbridge 1.0 RC1.1 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)** · [Bilder, Funktionen & Anleitung](./Releases/Drawbridge/README.md)
 
 ---
