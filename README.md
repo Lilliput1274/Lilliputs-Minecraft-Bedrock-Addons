@@ -30,11 +30,11 @@ Dunkle Haare, pinke Augen, ein frecher Totenkopf auf dem Hoodie und jede Menge G
 
 ## 🐉 Ancient Demon Wings – Zeit zum Abheben!
 
-Drachenflügel mit animierter Flughaut, harmonischen Bewegungen und drei wählbaren Größen (50 %, 65 %, 100 %). Die bereinigte V143 RC02 wurde im Spiel getestet. 🦇
+Warum zu Fuß gehen, wenn du mit mächtigen Dämonenflügeln durch die Lüfte gleiten kannst? Schwing dich über Berge und Wälder, entdecke deine Welt aus einer neuen Perspektive oder sorge einfach für einen spektakulären Auftritt. **Der Himmel gehört dir!** 🐉
 
 <img src="./Releases/Ancient_Demon_Wings/pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**✅ v1.8.37 – Official Release** · [Download .mcaddon](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon) · [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.md)
+**[⬇️ Ancient Demon Wings v1.8.37 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon)** · [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.md)
 
 ---
 
