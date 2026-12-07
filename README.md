@@ -34,7 +34,7 @@ Drachenflügel mit animierter Flughaut, harmonischen Bewegungen und drei wählba
 
 <img src="./Releases/Ancient_Demon_Wings/pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**✅ V143 RC02 – Build erfolgreich; öffentlicher Paketdownload folgt** · [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.md)
+**✅ v1.8.37 – Official Release** · [Download .mcaddon](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon) · [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.md)
 
 ---
 
