@@ -17,4 +17,8 @@ jobs:
           set -euo pipefail
           curl --fail --location --retry 3 'https://github.com/Lilliput1274/MineCraft_Addons/releases/download/Gothic_3D_Skin_v0.3.62_RC02/Gothic_3D_Skin_v0.3.62.mcpack' -o 'Gothic_3D_Skin_v0.3.62.mcpack'
           python3 -c "import zipfile,json; z=zipfile.ZipFile('Gothic_3D_Skin_v0.3.62.mcpack'); assert z.testzip() is None; assert json.loads(z.read('manifest.json'))['header']['version']==[0,3,62]"
+          if gh release view 'gothic-3d-skin-v0.3.62-rc02' --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release upload 'gothic-3d-skin-v0.3.62-rc02' 'Gothic_3D_Skin_v0.3.62.mcpack' --repo "$GITHUB_REPOSITORY" --clobber
+            exit 0
+          fi
           gh release create 'gothic-3d-skin-v0.3.62-rc02' 'Gothic_3D_Skin_v0.3.62.mcpack' --repo 'Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons' --target "$GITHUB_SHA" --prerelease --title 'Gothic 3D Skin v0.3.62 RC02' --notes 'Installation, Darstellung und Haaranimationen im Spiel bestätigt. Unverändertes MCPACK aus dem freigegebenen Entwicklungsbuild.'
