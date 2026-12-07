@@ -1,10 +1,12 @@
+**🇬🇧 English** | [🇩🇪 Deutsch](README.de.md)
+
 # Gothic 3D Skin
 
 ![Gothic 3D Skin](pack_icon.png)
 
 **v0.3.62 RC02 – Minecraft Bedrock Edition**
 
-Dunkles Gothic-Outfit mit Totenkopf-Hoodie, langen animierten Haaren, pinken Augen und Lederstiefeln.
+A dark Gothic outfit with a skull hoodie, long animated hair, pink eyes and leather boots.
 
 ## ⬇️ Download
 
@@ -12,6 +14,6 @@ Dunkles Gothic-Outfit mit Totenkopf-Hoodie, langen animierten Haaren, pinken Aug
 
 ## Installation
 
-MCPACK mit Minecraft Bedrock öffnen und das Resource Pack in der gewünschten Welt aktivieren.
+Open the MCPACK with Minecraft Bedrock and activate the Resource Pack in your chosen world.
 
-[⬅️ Zurück zur Sammlung](../../README.md)
+[⬅️ Back to the add-on collection](../../README.md)
