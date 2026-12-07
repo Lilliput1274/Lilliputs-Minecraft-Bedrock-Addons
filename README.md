@@ -11,6 +11,7 @@ Hier findest du die veröffentlichten Versionen, Anleitungen und Versionshinweis
 | Projekt | Beschreibung | Status | Projektseite |
 | --- | --- | --- | --- |
 | **🌉 Drawbridge** | Animierte Zugbrücken mit anpassbaren Materialien, Redstone und optionalen Ketten | **1.0 RC1.1** · Release Candidate | **[Drawbridge öffnen](./Releases/Drawbridge/README.md)** |
+| **Gothic 3D Skin** | Individuelles animiertes 3D-Spielermodell | **0.3.62 RC02** · Release Candidate | **[Gothic 3D Skin öffnen](./Releases/Gothic-3D-Skin/README.md)** |
 | **📏 More_Build_Range** | Einstellbare Baureichweite für Minecraft Bedrock | **1.5.0 in Entwicklung** · noch kein freigegebener Download | **[More_Build_Range öffnen](./Releases/More_Build_Range/README.md)** |
 | **🛠️ Bulk-Installer / Uninstaller** | Ganze Add-on-Sammlungen in einem Durchgang installieren oder gezielt gemeinsam deinstallieren | **Installer V11.8 / Uninstaller V1.5** · verfügbar | **[Installer / Uninstaller öffnen](./Releases/Bulk-Installer-Uninstaller/README.md)** |
 
@@ -27,6 +28,7 @@ Die veröffentlichten Downloads erscheinen unter **[GitHub Releases](https://git
 **Geplante eindeutige Release-Tags** verhindern, dass sich verschiedene Projekte im selben Repository gegenseitig überlagern:
 
 - Drawbridge: `drawbridge-v1.0.1-rc1.1` (aktuell), `drawbridge-v1.0.0-rc1` (Archiv)
+- Gothic 3D Skin: `gothic-3d-skin-v0.3.62-rc02`
 - More_Build_Range: `more-build-range-vX.Y.Z`
 - Installer: `bulk-installer-v11.8`
 - Uninstaller: `bulk-uninstaller-v1.5`
