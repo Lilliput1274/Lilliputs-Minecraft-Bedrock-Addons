@@ -1,5 +1,7 @@
 # 🐉 Ancient Demon Wings
 
+<img src="pack_icon.png" alt="Ancient Demon Wings" width="256">
+
 **Ancient Demon Wings – V143 RC02 für Minecraft Bedrock Edition**
 
 Animierte Drachenflügel mit unterschiedlichen Flughaltungen und Bewegungen. Die bereinigte V143 ist in Minecraft getestet und wird in drei Größen geliefert.
