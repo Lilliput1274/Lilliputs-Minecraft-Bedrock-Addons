@@ -33,6 +33,26 @@ Bei bestehenden Welten die neue Version von Behavior Pack und Resource Pack akti
 
 4. Flügel im Brustslot ausrüsten.
 
+## 🪽 Flügelgröße einstellen
+
+Die Flügel sind in **50 %, 65 % und 100 %** verfügbar. Ohne Änderung werden automatisch **65 %** verwendet.
+
+Öffne den Minecraft-Chat und gib einen dieser Befehle ein (die Welt muss die Ausführung von `/scriptevent` erlauben):
+
+| Größe | Befehl |
+| --- | --- |
+| Klein – 50 % | `/scriptevent ancient_demon_wings:set size 50` |
+| Standard – 65 % | `/scriptevent ancient_demon_wings:set size 65` |
+| Groß – 100 % | `/scriptevent ancient_demon_wings:set size 100` |
+
+**Aktuelle Größe anzeigen:**
+
+```mcfunction
+/scriptevent ancient_demon_wings:set size status
+```
+
+Die Auswahl wird **für jeden Spieler separat gespeichert**. Bei bereits ausgerüsteten Flügeln wird die gewählte Größe automatisch übernommen, auch während des Fluges. Im Chat bestätigt das Add-on die Auswahl.
+
 ## Entwicklungsstand
 
 Die V143 RC02 wurde aus der bereinigten Blockbench-Referenz erzeugt. Die bestehenden Flugfunktionen und die Auswahl der drei Flügelgrößen wurden beibehalten.
