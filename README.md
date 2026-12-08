@@ -16,7 +16,7 @@ A drawbridge is much cooler than an ordinary door! Build a bridge to suit your t
 
 <img src="./Releases/Drawbridge/preview.png" alt="Drawbridge – animated drawbridge" width="256">
 
-**[⬇️ Drawbridge 1.0 RC1.1 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)** · [Images, features & guide](./Releases/Drawbridge/README.md)
+**[⬇️ Drawbridge 1.0 RC1.1 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon?label=Downloads) · [Images, features & guide](./Releases/Drawbridge/README.md)
 
 ---
 
@@ -26,7 +26,7 @@ Dark hair, pink eyes, a cheeky skull on the hoodie and plenty of Gothic charm. A
 
 ![Gothic 3D Skin – preview](./Releases/Gothic-3D-Skin/pack_icon.png)
 
-**[⬇️ Gothic 3D Skin v0.3.62 RC02 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack)** · [Explore & install the skin](./Releases/Gothic-3D-Skin/README.md)
+**[⬇️ Gothic 3D Skin v0.3.62 RC02 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack?label=Downloads) · [Explore & install the skin](./Releases/Gothic-3D-Skin/README.md)
 
 ---
 
@@ -36,7 +36,7 @@ Why walk when you can soar through the skies with mighty demon wings? Fly over m
 
 <img src="./Releases/Ancient_Demon_Wings/pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**[⬇️ Ancient Demon Wings v1.8.37 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon)** · [Wings, features & installation](./Releases/Ancient_Demon_Wings/README.md)
+**[⬇️ Ancient Demon Wings v1.8.37 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon?label=Downloads) · [Wings, features & installation](./Releases/Ancient_Demon_Wings/README.md)
 
 ---
 
@@ -44,7 +44,7 @@ Why walk when you can soar through the skies with mighty demon wings? Fly over m
 
 Downloaded several add-ons and tired of importing them individually? These handy Windows tools are made for you. **Install multiple packs in one go** – and remove them together whenever needed. 📦
 
-**[⬇️ Installer V11.8](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/bulk-installer-v11.8/Minecraft_Bedrock_Batch_Installer_V11.8.zip)** · **[⬇️ Uninstaller V1.5](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/bulk-uninstaller-v1.5/Minecraft_Bedrock_Batch_Uninstaller_V1.5.zip)** · [How it works](./Releases/Bulk-Installer-Uninstaller/README.md)
+**[⬇️ Installer V11.8](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/bulk-installer-v11.8/Minecraft_Bedrock_Batch_Installer_V11.8.zip)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/bulk-installer-v11.8/Minecraft_Bedrock_Batch_Installer_V11.8.zip?label=Downloads) · **[⬇️ Uninstaller V1.5](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/bulk-uninstaller-v1.5/Minecraft_Bedrock_Batch_Uninstaller_V1.5.zip)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/bulk-uninstaller-v1.5/Minecraft_Bedrock_Batch_Uninstaller_V1.5.zip?label=Downloads) · [How it works](./Releases/Bulk-Installer-Uninstaller/README.md)
 
 ---
 
