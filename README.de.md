@@ -16,7 +16,7 @@ Eine Zugbrücke ist doch viel cooler als eine gewöhnliche Tür! Errichte eine B
 
 <img src="./Releases/Drawbridge/preview.png" alt="Drawbridge – animierte Zugbrücke" width="256">
 
-**[⬇️ Drawbridge 1.0 RC1.1 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon?label=Downloads) · [Bilder, Funktionen & Anleitung](./Releases/Drawbridge/README.de.md)
+**[⬇️ Drawbridge 1.0 RC1.1 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon?label=Downloads&displayAssetName=false) · [Bilder, Funktionen & Anleitung](./Releases/Drawbridge/README.de.md)
 
 ---
 
@@ -26,7 +26,7 @@ Dunkle Haare, pinke Augen, ein frecher Totenkopf auf dem Hoodie und jede Menge G
 
 ![Gothic 3D Skin – Vorschau](./Releases/Gothic-3D-Skin/pack_icon.png)
 
-**[⬇️ Gothic 3D Skin v0.3.62 RC02 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack?label=Downloads) · [Skin entdecken & installieren](./Releases/Gothic-3D-Skin/README.de.md)
+**[⬇️ Gothic 3D Skin v0.3.62 RC02 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/gothic-3d-skin-v0.3.62-rc02/Gothic_3D_Skin_v0.3.62.mcpack?label=Downloads&displayAssetName=false) · [Skin entdecken & installieren](./Releases/Gothic-3D-Skin/README.de.md)
 
 ---
 
@@ -36,7 +36,7 @@ Warum zu Fuß gehen, wenn du mit mächtigen Dämonenflügeln durch die Lüfte gl
 
 <img src="./Releases/Ancient_Demon_Wings/pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**[⬇️ Ancient Demon Wings v1.8.37 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon?label=Downloads) · [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.de.md)
+**[⬇️ Ancient Demon Wings v1.8.37 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon?label=Downloads&displayAssetName=false) · [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.de.md)
 
 ---
 
@@ -44,7 +44,7 @@ Warum zu Fuß gehen, wenn du mit mächtigen Dämonenflügeln durch die Lüfte gl
 
 Du hast mehrere Add-ons heruntergeladen und keine Lust, jedes einzeln zu importieren? Genau dafür sind diese kleinen Windows-Helfer gedacht. **Mehrere Packs in einem Rutsch installieren** – und bei Bedarf wieder gemeinsam entfernen. 📦
 
-**[⬇️ Installer V11.8](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/bulk-installer-v11.8/Minecraft_Bedrock_Batch_Installer_V11.8.zip)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/bulk-installer-v11.8/Minecraft_Bedrock_Batch_Installer_V11.8.zip?label=Downloads) · **[⬇️ Uninstaller V1.5](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/bulk-uninstaller-v1.5/Minecraft_Bedrock_Batch_Uninstaller_V1.5.zip)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/bulk-uninstaller-v1.5/Minecraft_Bedrock_Batch_Uninstaller_V1.5.zip?label=Downloads) · [So funktioniert's](./Releases/Bulk-Installer-Uninstaller/README.de.md)
+**[⬇️ Installer V11.8](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/bulk-installer-v11.8/Minecraft_Bedrock_Batch_Installer_V11.8.zip)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/bulk-installer-v11.8/Minecraft_Bedrock_Batch_Installer_V11.8.zip?label=Downloads&displayAssetName=false) · **[⬇️ Uninstaller V1.5](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/bulk-uninstaller-v1.5/Minecraft_Bedrock_Batch_Uninstaller_V1.5.zip)** ![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/bulk-uninstaller-v1.5/Minecraft_Bedrock_Batch_Uninstaller_V1.5.zip?label=Downloads&displayAssetName=false) · [So funktioniert's](./Releases/Bulk-Installer-Uninstaller/README.de.md)
 
 ---
 
