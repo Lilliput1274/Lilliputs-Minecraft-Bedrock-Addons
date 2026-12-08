@@ -1,0 +1,93 @@
+name: Update public release descriptions
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/update-release-descriptions.yml']
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Update descriptions only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          gh release edit 'ancient-demon-wings-v1.8.37' --repo "$GITHUB_REPOSITORY" --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Fly through your Minecraft world with animated demon wings in three selectable sizes. Equip the wings in your chest slot. For existing worlds, activate both updated packs.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Ancient_Demon_Wings/README.md)
+
+          ### 🇩🇪 Deutsch
+          Fliege mit animierten Dämonenflügeln in drei wählbaren Größen durch deine Minecraft-Welt. Rüste die Flügel im Brustslot aus. Aktiviere bei bestehenden Welten beide aktualisierten Packs.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Ancient_Demon_Wings/README.de.md)
+          NOTES
+          gh release edit 'ancient-demon-wings-v1.8.34-rc02' --repo "$GITHUB_REPOSITORY" --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Animated demon wings with three selectable sizes. This is an older preview version; we recommend v1.8.37.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Ancient_Demon_Wings/README.md)
+
+          ### 🇩🇪 Deutsch
+          Animierte Dämonenflügel in drei wählbaren Größen. Dies ist eine ältere Vorabversion; empfohlen wird v1.8.37.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Ancient_Demon_Wings/README.de.md)
+          NOTES
+          gh release edit 'gothic-3d-skin-v0.3.62-rc02' --repo "$GITHUB_REPOSITORY" --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Give your character a Gothic look with animated long hair, pink eyes, a skull hoodie and leather boots. Open the MCPACK with Minecraft Bedrock and activate the resource pack.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Gothic-3D-Skin/README.md)
+
+          ### 🇩🇪 Deutsch
+          Verpasse deinem Charakter einen Gothic-Look mit animierten langen Haaren, pinken Augen, Totenkopf-Hoodie und Lederstiefeln. Öffne das MCPACK mit Minecraft Bedrock und aktiviere das Ressourcenpaket.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Gothic-3D-Skin/README.de.md)
+          NOTES
+          gh release edit 'bulk-installer-v11.8' --repo "$GITHUB_REPOSITORY" --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Install multiple Minecraft Bedrock packs in one go on Windows. Supports updates, dependency checks and optional world assignments. Downgrades require confirmation. Extract the ZIP, close Minecraft and run Start_Installer.cmd. Back up important worlds first.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Bulk-Installer-Uninstaller/README.md)
+
+          ### 🇩🇪 Deutsch
+          Installiere mehrere Minecraft-Bedrock-Packs auf einmal unter Windows. Unterstützt Updates, Abhängigkeitsprüfung und optionale Weltzuordnung. Downgrades erfordern eine Bestätigung. ZIP entpacken, Minecraft schließen und Start_Installer.cmd starten. Wichtige Welten vorher sichern.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Bulk-Installer-Uninstaller/README.de.md)
+          NOTES
+          gh release edit 'bulk-uninstaller-v1.5' --repo "$GITHUB_REPOSITORY" --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Remove multiple Minecraft Bedrock packs at once on Windows, optionally including their world assignments. If a backup fails, continuing requires explicit confirmation. Extract the ZIP, close Minecraft and run Start_Uninstaller.cmd. Back up important worlds first.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Bulk-Installer-Uninstaller/README.md)
+
+          ### 🇩🇪 Deutsch
+          Entferne mehrere Minecraft-Bedrock-Packs auf einmal unter Windows, optional einschließlich ihrer Weltzuordnungen. Bei fehlgeschlagener Sicherung ist eine ausdrückliche Bestätigung erforderlich. ZIP entpacken, Minecraft schließen und Start_Uninstaller.cmd starten. Wichtige Welten vorher sichern.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Bulk-Installer-Uninstaller/README.de.md)
+          NOTES
+          gh release edit 'drawbridge-v1.0.1-rc1.1' --repo "$GITHUB_REPOSITORY" --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Build animated, redstone-controlled drawbridges with selectable sizes, materials and optional chains. This preview improves how the bridge closes against its anchor. Open the MCADDON and activate both packs. Back up existing worlds before updating.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Drawbridge/README.md)
+
+          ### 🇩🇪 Deutsch
+          Baue animierte, per Redstone gesteuerte Zugbrücken mit wählbaren Größen, Materialien und optionalen Ketten. Diese Vorabversion verbessert das Schließen der Brücke am Anker. MCADDON öffnen und beide Packs aktivieren. Bestehende Welten vor dem Update sichern.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Drawbridge/README.de.md)
+          NOTES
+          gh release edit 'drawbridge-v1.0.0-rc1' --repo "$GITHUB_REPOSITORY" --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Build animated drawbridges with 32 size combinations, selectable materials, optional chains and redstone controls. This is an older preview; RC1.1 is recommended. Back up existing worlds before installation.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Drawbridge/README.md)
+
+          ### 🇩🇪 Deutsch
+          Baue animierte Zugbrücken mit 32 Größenkombinationen, wählbaren Materialien, optionalen Ketten und Redstone-Steuerung. Dies ist eine ältere Vorabversion; empfohlen wird RC1.1. Bestehende Welten vor der Installation sichern.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Drawbridge/README.de.md)
+          NOTES
