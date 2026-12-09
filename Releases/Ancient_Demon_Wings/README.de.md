@@ -19,9 +19,10 @@ Animierte Drachenflügel mit unterschiedlichen Flughaltungen und Bewegungen. Die
 
 ## ⬇️ Download
 
-**RC03 – bestätigter Build #155:** [Actions-Artefakt (ZIP, GitHub-Anmeldung erforderlich)](https://github.com/Lilliput1274/MineCraft_Addons/actions/runs/48269153368). Der dauerhafte öffentliche Release-Download steht noch aus. Vorherige Veröffentlichung:
 
-[**Ancient Demon Wings v1.8.37 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon)
+[**Ancient Demon Wings v1.8.77 RC03 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)
+
+**[Öffentliche Release-Seite](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/ancient-demon-wings-v1.8.77-rc03)**
 
 Bei bestehenden Welten die neue Version von Behavior Pack und Resource Pack aktivieren. Alte Wings gegebenenfalls neu vergeben.
 

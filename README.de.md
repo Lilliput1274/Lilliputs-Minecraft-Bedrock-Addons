@@ -44,11 +44,11 @@ Warum zu Fuß gehen, wenn du mit mächtigen Dämonenflügeln durch die Lüfte gl
 
 <img src="./Releases/Ancient_Demon_Wings/pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**[⬇️ Ancient Demon Wings v1.8.37 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon)**
+**[⬇️ Ancient Demon Wings v1.8.77 RC03 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)**
 
-![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon?label=Downloads&displayAssetName=false)
+![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon?label=Downloads&displayAssetName=false)
 
-**[v1.8.77 RC03 – bestätigter Testbuild](https://github.com/Lilliput1274/MineCraft_Addons/actions/runs/48269153368)** (Actions-Artefakt; dauerhafter Release ausstehend)
+**[⬇️ Ancient Demon Wings v1.8.77 RC03 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)**
 
 [Flügel, Funktionen & Installation](./Releases/Ancient_Demon_Wings/README.de.md)
 

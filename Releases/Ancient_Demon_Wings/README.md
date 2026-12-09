@@ -19,9 +19,10 @@ Animated dragon wings with different flight poses and movements. The refined V14
 
 ## ⬇️ Download
 
-**RC03 – confirmed build #155:** [Actions artifact (ZIP, GitHub sign-in required)](https://github.com/Lilliput1274/MineCraft_Addons/actions/runs/48269153368). Permanent public release download pending. Previous release:
 
-[**Ancient Demon Wings v1.8.37 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.37/Ancient_Demon_Wings_v1.8.37.mcaddon)
+[**Ancient Demon Wings v1.8.77 RC03 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)
+
+**[Public release page](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/ancient-demon-wings-v1.8.77-rc03)**
 
 For existing worlds, activate the new versions of both packs. Obtain new wings if necessary.
 
