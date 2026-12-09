@@ -1,0 +1,25 @@
+name: Update Wings RC03 public description
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/update-wings-rc03-description.yml']
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release edit 'ancient-demon-wings-v1.8.77-rc03' --repo "$GITHUB_REPOSITORY" --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Take to the skies with animated demon wings in three selectable sizes. Explore your Minecraft world from above and enjoy the freedom of flight. Equip the wings in your chest slot.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Ancient_Demon_Wings/README.md)
+
+          ### 🇩🇪 Deutsch
+          Schwing dich mit animierten Dämonenflügeln in drei wählbaren Größen in die Lüfte. Entdecke deine Minecraft-Welt von oben und genieße die Freiheit des Fliegens. Rüste die Flügel im Brustslot aus.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Ancient_Demon_Wings/README.de.md)
+          NOTES
