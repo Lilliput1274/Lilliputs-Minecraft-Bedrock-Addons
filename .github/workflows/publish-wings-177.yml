@@ -1,0 +1,37 @@
+name: Publish Wings 1.8.77 RC03
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-wings-177.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          from urllib.request import urlopen
+          from zipfile import ZipFile
+          from io import BytesIO
+          from pathlib import Path
+          import json, hashlib
+          with urlopen("https://sdmntprnortheu.oaiusercontent.com/files/00000000-09b8-81f4-b7dd-7c1aa95d5284/raw?se=2026-12-09T09%3A43%3A03Z&sp=r&sv=2026-06-06&sr=b&scid=386d7377-9baa-5f5e-9aaa-5233345b7dc0&skoid=b32d65cd-c8f1-46fb-90df-c208671889d4&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-09T09%3A18%3A22Z&ske=2026-12-10T09%3A18%3A22Z&sks=b&skv=2026-06-06&sig=QQL27ma9DBJhjrHgZ9INHM3L3xTMZPhyRxS5Qg2EMu0%3D", timeout=90) as r:
+              data=r.read()
+          assert hashlib.sha256(data).hexdigest()=='5d2676acbb2cb0bf452f28f4cf3e9d64263a4ce5e3415757f6463c2add5b00b3'
+          with ZipFile(BytesIO(data)) as z:
+              pack=z.read(next(n for n in z.namelist() if n.endswith('.mcaddon')))
+          with ZipFile(BytesIO(pack)) as z:
+              assert z.testzip() is None
+              packs=[n for n in z.namelist() if n.endswith('.mcpack')]
+              assert len(packs)==2
+              for n in packs:
+                  with ZipFile(BytesIO(z.read(n))) as b:
+                      assert b.testzip() is None
+                      assert json.loads(b.read('manifest.json'))['header']['version']==[1,8,77]
+          Path('Ancient_Demon_Wings_v1.8.77.mcaddon').write_bytes(pack)
+          PY
+          gh release create ancient-demon-wings-v1.8.77-rc03 Ancient_Demon_Wings_v1.8.77.mcaddon --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title 'Ancient Demon Wings v1.8.77 RC03' --notes $'Confirmed build #155. Smooth native flight, hover, view-directed movement, double-tap W and hold for speedflight. Double-tap Space to start/end flight.\n\nBestätigter Build #155. Ruckelfreier Flug, Schweben, Blickrichtungssteuerung, zweimal W und halten für Speedfly. Zweimal Leertaste zum Starten/Beenden.'
