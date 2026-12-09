@@ -4,64 +4,56 @@
 
 <img src="pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**Ancient Demon Wings – v1.8.77 RC03 für Minecraft Bedrock Edition**
-
-Animierte Drachenflügel mit unterschiedlichen Flughaltungen und Bewegungen. Die bereinigte V143 ist in Minecraft getestet und wird in drei Größen geliefert.
-
-| Eigenschaft | Stand |
-| --- | --- |
-| Modellreferenz | V143 RC02 (bereinigt) |
-| Release | v1.8.77 RC03 |
-| Build | #155 |
-| Flügelgrößen | 50 %, 65 %, 100 %; Standard 100 % |
-| Paketformat | .mcaddon (Behavior Pack + Resource Pack) |
-| Animationen | Flying, Standby, Speedflight, Roll Left/Right, Sleep/Wake, Walking, Running und Ground Pose |
+Mit **Ancient Demon Wings** bekommst du animierte Dämonenflügel, mit denen du durch deine Minecraft-Bedrock-Welt fliegen kannst. Die Flügel reagieren auf deine Bewegungen: Schweben, normaler Flug, schneller Flug und Kurven haben jeweils passende Animationen.
 
 ## ⬇️ Download
 
+[**Ancient Demon Wings v1.8.77 RC03 herunterladen (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)
 
-[**Ancient Demon Wings v1.8.77 RC03 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)
+## 🎮 Installation und erste Schritte
 
-**[Öffentliche Release-Seite](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/ancient-demon-wings-v1.8.77-rc03)**
-
-Bei bestehenden Welten die neue Version von Behavior Pack und Resource Pack aktivieren. Alte Wings gegebenenfalls neu vergeben.
-
-## 🎮 Installation
-
-1. Die `.mcaddon`-Datei mit Minecraft Bedrock öffnen.
-2. In der gewünschten Welt **Behavior Pack und Resource Pack** aktivieren.
-3. Flügel per Befehl erhalten:
+1. Lade die `.mcaddon`-Datei herunter und öffne sie mit **Minecraft Bedrock Edition**.
+2. Aktiviere in deiner Welt sowohl das **Verhaltenspaket (Behavior Pack)** als auch das **Ressourcenpaket (Resource Pack)**.
+3. Besorge dir die Flügel mit dem Befehl:
 
    ```mcfunction
    /give @s ancient_demon_wings:wings
    ```
 
-4. Flügel im Brustslot ausrüsten.
+4. Rüste die Flügel im **Brustslot** aus. Du kannst sie deshalb nicht gleichzeitig mit einem Brustpanzer tragen.
+5. Drücke **zweimal kurz die Leertaste**, um abzuheben.
 
-## 🎮 Flugsteuerung (Tastatur)
+Bei einer bereits bestehenden Welt müssen beide neuen Packs aktiviert sein. Alte Flügel gegebenenfalls durch das neue Item ersetzen.
 
-| Eingabe | Funktion |
+## 🕹️ Flugsteuerung (PC / Tastatur)
+
+| Taste | Wirkung |
 | --- | --- |
-| 2× Leertaste | Flug starten/beenden |
-| W | Flug in Blickrichtung |
-| 2× W + halten | Speedfly |
-| W loslassen | Speedfly beenden / schweben |
-| Leertaste halten | Aufsteigen |
-| Nach unten schauen + W | Zum Boden gleiten, dann 2× Leertaste |
+| **2× Leertaste** | Flug starten |
+| **W** | In Blickrichtung fliegen |
+| **2× W, dann W halten** | **Speedfly** – deutlich schneller fliegen |
+| **W loslassen** | Speedfly beenden; ohne Bewegungsinput schweben |
+| **Leertaste halten** | Aufsteigen |
+| **Maus nach unten + W** | Zum Boden hinabgleiten |
+| **2× Leertaste beim Landen** | Flugmodus beenden |
 
-Shift und Strg + W sind keine unterstützten Flugbefehle.
+**Wichtig:** Im Flug orientiert sich die Bewegung an deiner **Blickrichtung**. Schaust du nach oben und fliegst vorwärts, steigst du entsprechend; schaust du nach unten, sinkst du. Zum Beenden des Fluges kannst du zum Boden gleiten und dort **zweimal die Leertaste** drücken.
+
+**Shift ist keine Sinkflug-Taste.** Auch **Strg + W** aktiviert Speedfly nicht zuverlässig; verwende stattdessen **zweimal W und halte beim zweiten Drücken W gedrückt**.
+
+Die Flügel animieren sich passend zur Bewegung, etwa beim Schweben, bei Kurven und beim Schnellflug.
 
 ## 🪽 Flügelgröße einstellen
 
-Die Flügel sind in **50 %, 65 % und 100 %** verfügbar. Ohne Änderung werden automatisch **100 %** verwendet.
+Du kannst zwischen **50 %, 65 % und 100 %** wählen. Die **Standardgröße ist 100 %**.
 
-Öffne den Minecraft-Chat und gib einen dieser Befehle ein (die Welt muss die Ausführung von `/scriptevent` erlauben):
+Öffne den Minecraft-Chat und verwende:
 
 | Größe | Befehl |
 | --- | --- |
 | Klein – 50 % | `/scriptevent ancient_demon_wings:set size 50` |
-| Medium – 65 % | `/scriptevent ancient_demon_wings:set size 65` |
-| Standard – 100 % | `/scriptevent ancient_demon_wings:set size 100` |
+| Mittel – 65 % | `/scriptevent ancient_demon_wings:set size 65` |
+| Groß – 100 % | `/scriptevent ancient_demon_wings:set size 100` |
 
 **Aktuelle Größe anzeigen:**
 
@@ -69,12 +61,14 @@ Die Flügel sind in **50 %, 65 % und 100 %** verfügbar. Ohne Änderung werden a
 /scriptevent ancient_demon_wings:set size status
 ```
 
-Die Auswahl wird **für jeden Spieler separat gespeichert**. Bei bereits ausgerüsteten Flügeln wird die gewählte Größe automatisch übernommen, auch während des Fluges. Im Chat bestätigt das Add-on die Auswahl.
+Die gewählte Größe wird **pro Spieler gespeichert** und auch bei bereits ausgerüsteten Flügeln übernommen. Der Befehl benötigt die Berechtigung, `/scriptevent` auszuführen.
 
-## Entwicklungsstand
+## ℹ️ Hinweise
 
-Die V143 RC02 wurde aus der bereinigten Blockbench-Referenz erzeugt. Die bestehenden Flugfunktionen und die Auswahl der drei Flügelgrößen wurden beibehalten.
+- Die Flügel belegen den Brustslot; Rüstung und Flügel können dort nicht gleichzeitig ausgerüstet werden.
+- Flugsteuerung und Animationen funktionieren mit dem ausgerüsteten Flügel-Item; es ist kein zweites Flug-Item erforderlich.
+- Wenn die Flügel nach einem Update nicht richtig angezeigt werden, prüfe, ob **beide** aktuellen Packs in der Welt aktiviert sind.
 
-[**Quellstand im Entwicklungsrepository**](https://github.com/Lilliput1274/MineCraft_Addons/tree/e5c4ed330368f218379d865cfed1c69d85da6288/Ancient_Demon_Wings)
+[Quellcode und Entwicklung](https://github.com/Lilliput1274/MineCraft_Addons/tree/e5c4ed330368f218379d865cfed1c69d85da6288/Ancient_Demon_Wings)
 
 [⬅️ Zurück zur Add-on-Sammlung](../../README.de.md)

@@ -4,77 +4,71 @@
 
 <img src="pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**Ancient Demon Wings – v1.8.77 RC03 for Minecraft Bedrock Edition**
-
-Animated dragon wings with different flight poses and movements. The refined V143 model has been tested in Minecraft and comes in three sizes.
-
-| Feature | Details |
-| --- | --- |
-| Model reference | V143 RC02 (refined) |
-| Release | v1.8.77 RC03 |
-| Build | #155 |
-| Wing sizes | 50%, 65%, 100%; default 100% |
-| Package format | .mcaddon (Behavior Pack + Resource Pack) |
-| Animations | Flying, Standby, Speedflight, Roll Left/Right, Sleep/Wake, Walking, Running and Ground Pose |
+**Ancient Demon Wings** gives you animated demon wings for flying across your Minecraft Bedrock world. The wings respond to your movements, with animations for hovering, normal flight, speedflight and turning.
 
 ## ⬇️ Download
 
+[**Download Ancient Demon Wings v1.8.77 RC03 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)
 
-[**Ancient Demon Wings v1.8.77 RC03 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)
+## 🎮 Installation and getting started
 
-**[Public release page](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/ancient-demon-wings-v1.8.77-rc03)**
-
-For existing worlds, activate the new versions of both packs. Obtain new wings if necessary.
-
-## 🎮 Installation
-
-1. Open the `.mcaddon` file with Minecraft Bedrock.
-2. Activate both the **Behavior Pack and Resource Pack** in your world.
-3. Obtain the wings using:
+1. Download the `.mcaddon` file and open it with **Minecraft Bedrock Edition**.
+2. Activate both the **Behavior Pack** and **Resource Pack** in your world.
+3. Get the wings with this command:
 
    ```mcfunction
    /give @s ancient_demon_wings:wings
    ```
 
-4. Equip the wings in the chest slot.
+4. Equip the wings in your **chest armor slot**. You cannot wear a chestplate at the same time.
+5. **Double-tap Space** to take off.
 
-## 🎮 Flight controls (keyboard)
+For existing worlds, activate both updated packs. You may need to replace older wing items with the new one.
 
-| Input | Function |
+## 🕹️ Flight controls (PC / keyboard)
+
+| Key | Action |
 | --- | --- |
-| Double-tap Space | Start/end flight |
-| W | Fly in view direction |
-| Double-tap W and hold | Speedflight |
-| Release W | End speedflight / hover |
-| Hold Space | Ascend |
-| Look down + W | Glide to ground, then double-tap Space |
+| **Double-tap Space** | Start flying |
+| **W** | Fly in the direction you are looking |
+| **Double-tap W, then hold W** | **Speedflight** – fly significantly faster |
+| **Release W** | Stop speedflight; hover when not moving |
+| **Hold Space** | Ascend |
+| **Look down + W** | Glide toward the ground |
+| **Double-tap Space when landing** | End flight |
 
-Shift and Ctrl + W are not supported flight controls.
+**Important:** Flight follows your **view direction**. Look up while moving forward to climb or look down to descend. To end flight, glide to the ground and **double-tap Space**.
 
-## 🪽 Adjust wing size
+**Shift does not control descent.** **Ctrl + W** does not reliably trigger speedflight either; use **double-tap W and keep holding W on the second press**.
 
-Choose between **50%, 65% and 100%**. The default is **100%**.
+Wing animations adapt to your movement, including hovering, turning and faster flight.
 
-Open Minecraft chat and enter one of these commands (permission to execute `/scriptevent` is required):
+## 🪽 Change wing size
+
+Choose between **50%, 65% and 100%**. The **default size is 100%**.
+
+Open Minecraft chat and enter:
 
 | Size | Command |
 | --- | --- |
 | Small – 50% | `/scriptevent ancient_demon_wings:set size 50` |
 | Medium – 65% | `/scriptevent ancient_demon_wings:set size 65` |
-| Default – 100% | `/scriptevent ancient_demon_wings:set size 100` |
+| Large – 100% | `/scriptevent ancient_demon_wings:set size 100` |
 
-**Check the current size:**
+**Show current size:**
 
 ```mcfunction
 /scriptevent ancient_demon_wings:set size status
 ```
 
-The selection is **saved separately for each player**. Equipped wings automatically adopt the selected size, even during flight. The add-on confirms your selection in chat.
+The selection is **saved for each player** and applies to wings that are already equipped. The command requires permission to run `/scriptevent`.
 
-## Development status
+## ℹ️ Notes
 
-V143 RC02 was generated from the refined Blockbench reference. Existing flight features and all three wing sizes were retained.
+- Wings occupy your chest armor slot; you cannot equip a chestplate simultaneously.
+- The equipped wings item handles flight controls and animations; no separate flight item is needed.
+- If the wings do not display properly after updating, confirm that **both** current packs are activated in the world.
 
-[**Source in the development repository**](https://github.com/Lilliput1274/MineCraft_Addons/tree/e5c4ed330368f218379d865cfed1c69d85da6288/Ancient_Demon_Wings)
+[Source code and development](https://github.com/Lilliput1274/MineCraft_Addons/tree/e5c4ed330368f218379d865cfed1c69d85da6288/Ancient_Demon_Wings)
 
 [⬅️ Back to the add-on collection](../../README.md)
