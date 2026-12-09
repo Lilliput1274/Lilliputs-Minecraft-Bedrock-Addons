@@ -30,9 +30,9 @@ Dunkle Haare, pinke Augen, ein frecher Totenkopf auf dem Hoodie und jede Menge G
 
 ![Gothic 3D Skin – Vorschau](./Releases/Gothic-3D-Skin/pack_icon.png)
 
-**[⬇️ Gothic 3D Skin v0.3.65 RC03 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.65-rc03/Gothic_3D_Skin_v0.3.65.mcaddon)**
+**[⬇️ Gothic 3D Skin v0.3.66 RC03 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.66-rc03/Gothic_3D_Skin_v0.3.66.mcaddon)**
 
-![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/gothic-3d-skin-v0.3.65-rc03/Gothic_3D_Skin_v0.3.65.mcaddon?label=Downloads&displayAssetName=false)
+![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/gothic-3d-skin-v0.3.66-rc03/Gothic_3D_Skin_v0.3.66.mcaddon?label=Downloads&displayAssetName=false)
 
 [Skin entdecken & installieren](./Releases/Gothic-3D-Skin/README.de.md)
 

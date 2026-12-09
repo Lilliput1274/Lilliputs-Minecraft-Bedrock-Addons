@@ -4,13 +4,13 @@
 
 ![Gothic 3D Skin](pack_icon.png)
 
-**v0.3.65 RC03 – Minecraft Bedrock Edition**
+**v0.3.66 RC03 – Minecraft Bedrock Edition**
 
 A dark Gothic outfit with a skull hoodie, long animated hair, pink eyes and leather boots.
 
 ## ⬇️ Download
 
-**[Gothic 3D Skin RC03 (.mcaddon)](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.65-rc03/Gothic_3D_Skin_v0.3.65.mcaddon)**
+**[Gothic 3D Skin RC03 (.mcaddon)](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.66-rc03/Gothic_3D_Skin_v0.3.66.mcaddon)**
 
 ## Installation and use
 

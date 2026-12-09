@@ -15,14 +15,19 @@ jobs:
           set -euo pipefail
           python3 - <<'PY'
           import urllib.request, hashlib, zipfile, io, pathlib
-          data = urllib.request.urlopen("https://sdmntprnortheu.oaiusercontent.com/files/00000000-cf98-81f4-8a14-39d471ad53aa/raw?se=2026-12-09T14%3A10%3A38Z&sp=r&sv=2026-06-06&sr=b&scid=d77bf03c-0c90-5e7e-b59b-f59820936ef0&skoid=b32d65cd-c8f1-46fb-90df-c208671889d4&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-09T08%3A21%3A32Z&ske=2026-12-10T08%3A21%3A32Z&sks=b&skv=2026-06-06&sig=K4qKVmXpm5qA6fyAObVnRoW9XtlY1nP%2BTdDWSLK8CkA%3D").read()
-          assert hashlib.sha256(data).hexdigest() == '820c60ec41cdc12408b9f3561e0e8033f14243a65d3176a93f1a56d840f38543'
+          data = urllib.request.urlopen("https://sdmntprnortheu.oaiusercontent.com/files/00000000-2214-81f4-8da6-74ef3434fd4d/raw?se=2026-12-09T14%3A22%3A11Z&sp=r&sv=2026-06-06&sr=b&scid=65c43988-646c-5783-85ce-102265360ab0&skoid=b32d65cd-c8f1-46fb-90df-c208671889d4&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-09T02%3A20%3A04Z&ske=2026-12-10T02%3A20%3A04Z&sks=b&skv=2026-06-06&sig=RtQz4eVeeBXwmBRBdHg%2BDkn/g5AZJ5MRyNt0OjNV3JM%3D").read()
+          assert hashlib.sha256(data).hexdigest() == '3c4ebc775f5d41bd14fbaeb791061d38b774c9e4bbb36243e3718653e22a1a57'
           with zipfile.ZipFile(io.BytesIO(data)) as z:
-              name = next(n for n in z.namelist() if n.endswith('Gothic_3D_Skin_v0.3.65.mcaddon'))
-              pathlib.Path('Gothic_3D_Skin_v0.3.65.mcaddon').write_bytes(z.read(name))
+              name = next(n for n in z.namelist() if n.endswith('Gothic_3D_Skin_v0.3.66.mcaddon'))
+              pathlib.Path('Gothic_3D_Skin_v0.3.66.mcaddon').write_bytes(z.read(name))
+          with zipfile.ZipFile('Gothic_3D_Skin_v0.3.66.mcaddon') as z:
+              import json
+              for n in z.namelist():
+                  with zipfile.ZipFile(io.BytesIO(z.read(n))) as pack:
+                      assert json.loads(pack.read('manifest.json'))['header']['version'] == [0,3,66]
+                      assert 'pack_icon.png' in pack.namelist()
           PY
-          echo '24c73c964792575eb4e240b22c09a8488865a02e6eab91556d016cae7ca2226e  Gothic_3D_Skin_v0.3.65.mcaddon' | sha256sum -c -
-          gh release create 'gothic-3d-skin-v0.3.65-rc03' 'Gothic_3D_Skin_v0.3.65.mcaddon' --repo "$GITHUB_REPOSITORY" --prerelease --title 'Gothic 3D Skin v0.3.65 RC03' --notes-file - <<'NOTES'
+          gh release create 'gothic-3d-skin-v0.3.66-rc03' 'Gothic_3D_Skin_v0.3.66.mcaddon' --repo "$GITHUB_REPOSITORY" --prerelease --title 'Gothic 3D Skin v0.3.66 RC03' --notes-file - <<'NOTES'
           ### 🇬🇧 English
           Give your character a Gothic look with animated long hair, pink eyes, a skull hoodie and leather boots. Equip the Gothic item in your head slot to change your appearance, and remove it to return to your personal skin.
 

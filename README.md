@@ -30,9 +30,9 @@ Dark hair, pink eyes, a cheeky skull on the hoodie and plenty of Gothic charm. A
 
 ![Gothic 3D Skin – preview](./Releases/Gothic-3D-Skin/pack_icon.png)
 
-**[⬇️ Gothic 3D Skin v0.3.65 RC03 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.65-rc03/Gothic_3D_Skin_v0.3.65.mcaddon)**
+**[⬇️ Gothic 3D Skin v0.3.66 RC03 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/gothic-3d-skin-v0.3.66-rc03/Gothic_3D_Skin_v0.3.66.mcaddon)**
 
-![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/gothic-3d-skin-v0.3.65-rc03/Gothic_3D_Skin_v0.3.65.mcaddon?label=Downloads&displayAssetName=false)
+![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/gothic-3d-skin-v0.3.66-rc03/Gothic_3D_Skin_v0.3.66.mcaddon?label=Downloads&displayAssetName=false)
 
 [Explore & install the skin](./Releases/Gothic-3D-Skin/README.md)
 
