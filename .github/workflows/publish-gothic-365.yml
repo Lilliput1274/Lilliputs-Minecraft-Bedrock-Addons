@@ -1,0 +1,28 @@
+name: Publish Gothic 3D Skin RC03
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-gothic-365.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          curl -fL --retry 3 'https://github.com/Lilliput1274/MineCraft_Addons/releases/download/Gothic_3D_Skin_v0.3.65_MP_Test/Gothic_3D_Skin_v0.3.65.mcaddon' -o 'Gothic_3D_Skin_v0.3.65.mcaddon'
+          echo '24c73c964792575eb4e240b22c09a8488865a02e6eab91556d016cae7ca2226e  Gothic_3D_Skin_v0.3.65.mcaddon' | sha256sum -c -
+          gh release create 'gothic-3d-skin-v0.3.65-rc03' 'Gothic_3D_Skin_v0.3.65.mcaddon' --repo "$GITHUB_REPOSITORY" --prerelease --title 'Gothic 3D Skin v0.3.65 RC03' --notes-file - <<'NOTES'
+          ### 🇬🇧 English
+          Give your character a Gothic look with animated long hair, pink eyes, a skull hoodie and leather boots. Equip the Gothic item in your head slot to change your appearance, and remove it to return to your personal skin.
+
+          [Features & instructions](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Gothic-3D-Skin/README.md)
+
+          ### 🇩🇪 Deutsch
+          Verpasse deinem Charakter einen Gothic-Look mit animierten langen Haaren, pinken Augen, Totenkopf-Hoodie und Lederstiefeln. Rüste das Gothic-Item im Kopfslot aus, um dein Aussehen zu wechseln. Lege es ab, um zu deinem eigenen Skin zurückzukehren.
+
+          [Funktionen & Anleitung](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Gothic-3D-Skin/README.de.md)
+          NOTES
