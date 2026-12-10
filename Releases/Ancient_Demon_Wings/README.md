@@ -8,7 +8,11 @@
 
 ## ⬇️ Download
 
-[**Download Ancient Demon Wings v1.8.108 RC04 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.108-rc04/Ancient_Demon_Wings_1.8.108.mcaddon)
+[**Download Ancient Demon Wings v1.8.109 RC05 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.109-rc05/Ancient_Demon_Wings_1.8.109.mcaddon)
+
+## 🔊 Wing flap sounds
+
+Three natural sound variations synchronized with the flight animations; volume and pitch vary between hovering, normal flight, backward flight, banking and speedflight. Wings remain silent on the ground. Audio source: [Large Wings Flap](https://opengameart.org/content/large-wings-flap), CC0.
 
 ## 🎮 Installation and getting started
 

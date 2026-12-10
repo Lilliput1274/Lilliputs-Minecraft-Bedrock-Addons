@@ -8,7 +8,11 @@ Mit **Ancient Demon Wings** bekommst du animierte Dämonenflügel, mit denen du 
 
 ## ⬇️ Download
 
-[**Ancient Demon Wings v1.8.108 RC04 herunterladen (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.108-rc04/Ancient_Demon_Wings_1.8.108.mcaddon)
+[**Ancient Demon Wings v1.8.109 RC05 herunterladen (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.109-rc05/Ancient_Demon_Wings_1.8.109.mcaddon)
+
+## 🔊 Flügelschlag-Geräusche
+
+Drei natürliche Soundvarianten, synchron zur Fluganimation; unterschiedliche Lautstärke und Tonhöhe für Schweben, Normalflug, Rückwärtsflug, Kurven und Speedflug. Am Boden bleiben die Flügel still. Audioquelle: [Large Wings Flap](https://opengameart.org/content/large-wings-flap), CC0.
 
 ## 🎮 Installation und erste Schritte
 

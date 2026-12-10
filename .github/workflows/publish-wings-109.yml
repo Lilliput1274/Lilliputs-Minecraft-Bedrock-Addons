@@ -1,0 +1,53 @@
+name: Publish Ancient Demon Wings v1.8.109 RC05
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-wings-109.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and validate approved development build #187
+        env:
+          ARTIFACT_URL: 'https://sdmntprnortheu.oaiusercontent.com/files/00000000-719c-81f4-9404-01cd2aca3485/raw?se=2026-12-10T12%3A02%3A15Z&sp=r&sv=2026-06-06&sr=b&scid=ac5beed2-9bc6-53d4-98a4-b15025850c66&skoid=b32d65cd-c8f1-46fb-90df-c208671889d4&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-10T10%3A56%3A26Z&ske=2026-12-11T10%3A56%3A26Z&sks=b&skv=2026-06-06&sig=SEjA2%2Bu9UD%2BW96aoGpW5Espy7nOVRdT/CNCDlgq1qbM%3D'
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib,io,json,os,pathlib,urllib.request,zipfile
+          url=os.environ['ARTIFACT_URL']
+          with urllib.request.urlopen(url,timeout=75) as f: data=f.read()
+          assert hashlib.sha256(data).hexdigest()=='a71bc6451ef95856dd8d6fb9a2320f233d0855b0a5e5be58be33c9010924ec10','Wrong Actions artifact'
+          with zipfile.ZipFile(io.BytesIO(data)) as z:
+              assert z.testzip() is None
+              names=z.namelist()
+              assert names==['Ancient_Demon_Wings_1.8.109.mcaddon'],names
+              addon=z.read('Ancient_Demon_Wings_1.8.109.mcaddon')
+          assert hashlib.sha256(addon).hexdigest()=='751b051f85229f2b2013f6d3def78f0069f57147f3940856409267acd9c850d5','Wrong add-on'
+          with zipfile.ZipFile(io.BytesIO(addon)) as z:
+              assert z.testzip() is None
+              packs=z.namelist()
+              assert len(packs)==2 and all(n.endswith('.mcpack') for n in packs)
+              for pack in packs:
+                  with zipfile.ZipFile(io.BytesIO(z.read(pack))) as p:
+                      assert p.testzip() is None
+                      assert json.loads(p.read('manifest.json'))['header']['version']==[1,8,109]
+          pathlib.Path('Ancient_Demon_Wings_1.8.109.mcaddon').write_bytes(addon)
+          PY
+      - name: Publish RC05 release with validated mcaddon
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create 'ancient-demon-wings-v1.8.109-rc05' 'Ancient_Demon_Wings_1.8.109.mcaddon' --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title 'Ancient Demon Wings v1.8.109 RC05' --notes-file - <<'NOTES'
+          ## 🇬🇧 English
+          Verified development build **#187** (commit `f932dfd2b034d9527b62267a2ecd23db7a1e444f`).
+          New synchronized wing flap sounds with three CC0 variations and flight-mode-specific volume and pitch. Sound confirmed in game by the developer. Smooth native flight, improved landing and obstacle checks, corrected wing geometry, 8 armor points, fall-damage protection while equipped, normal player HUD and optional debug logs (off by default).
+          See [features and installation](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Ancient_Demon_Wings/README.md).
+
+          ## 🇩🇪 Deutsch
+          Geprüfter Entwicklungs-Build **#187** (Commit `f932dfd2b034d9527b62267a2ecd23db7a1e444f`).
+          Neue synchronisierte Flügelschlag-Geräusche mit drei CC0-Varianten und flugmodusabhängiger Lautstärke und Tonhöhe. Sound vom Entwickler im Spiel bestätigt. Sanfter nativer Flug, verbesserte Landung und Hindernisprüfung, korrigierte Flügelgeometrie, 8 Rüstungspunkte, Fallschadenschutz beim Tragen, normales Spieler-HUD und optionale Debug-Logs (standardmäßig aus).
+          Siehe [Funktionen und Installation](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/blob/main/Releases/Ancient_Demon_Wings/README.de.md).
+          NOTES

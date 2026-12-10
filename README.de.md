@@ -44,11 +44,11 @@ Warum zu Fuß gehen, wenn du mit mächtigen Dämonenflügeln durch die Lüfte gl
 
 <img src="./Releases/Ancient_Demon_Wings/pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**[⬇️ Ancient Demon Wings v1.8.108 RC04 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.108-rc04/Ancient_Demon_Wings_1.8.108.mcaddon)
+**[⬇️ Ancient Demon Wings v1.8.109 RC05 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.109-rc05/Ancient_Demon_Wings_1.8.109.mcaddon)
 
-**Neu in v1.8.108 RC04:** weichere Übergänge zwischen Flughaltungen, korrigierte Landung und Kollisionserkennung, 8 Rüstungspunkte, Fallschadenschutz beim Tragen und verbessertes HUD.**
+**Neu in v1.8.109 RC05:** weichere Übergänge zwischen Flughaltungen, korrigierte Landung und Kollisionserkennung, 8 Rüstungspunkte, Fallschadenschutz beim Tragen und verbessertes HUD.**
 
-![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.108-rc04/Ancient_Demon_Wings_1.8.108.mcaddon?label=Downloads&displayAssetName=false)
+![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.109-rc05/Ancient_Demon_Wings_1.8.109.mcaddon?label=Downloads&displayAssetName=false)
 
 **
 
