@@ -8,7 +8,7 @@ Mit **Ancient Demon Wings** bekommst du animierte Dämonenflügel, mit denen du 
 
 ## ⬇️ Download
 
-[**Ancient Demon Wings v1.8.77 RC03 herunterladen (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)
+[**Ancient Demon Wings v1.8.108 RC04 herunterladen (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.108-rc04/Ancient_Demon_Wings_1.8.108.mcaddon)
 
 ## 🎮 Installation und erste Schritte
 
@@ -27,21 +27,27 @@ Bei einer bereits bestehenden Welt müssen beide neuen Packs aktiviert sein. Alt
 
 ## 🕹️ Flugsteuerung (PC / Tastatur)
 
-| Taste | Wirkung |
+| Taste / Aktion | Wirkung |
 | --- | --- |
-| **2× Leertaste** | Flug starten |
-| **W** | In Blickrichtung fliegen |
-| **2× W, dann W halten** | **Speedfly** – deutlich schneller fliegen |
-| **W loslassen** | Speedfly beenden; ohne Bewegungsinput schweben |
+| **2× Leertaste** | Abheben; erneut zweimal drücken zum Beenden des Flugmodus |
+| **W** | In Blickrichtung vorwärtsfliegen |
+| **2× W, dann W halten** | Schneller Speedflug |
+| **S** | Rückwärtsfliegen |
+| **A / D** | Kurvenflug mit seitlicher Neigung |
+| **Bewegungstasten loslassen** | Schweben |
 | **Leertaste halten** | Aufsteigen |
-| **Maus nach unten + W** | Zum Boden hinabgleiten |
-| **2× Leertaste beim Landen** | Flugmodus beenden |
+| **Ohne Bewegungseingabe nach unten schauen (etwa 45–60°)** | Kontrollierter Sinkflug; je steiler der Blick, desto schneller |
+| **Geeigneten Boden erreichen** | Automatische Landung, sofern ausreichend Platz zum Aufrichten vorhanden ist |
 
-**Wichtig:** Im Flug orientiert sich die Bewegung an deiner **Blickrichtung**. Schaust du nach oben und fliegst vorwärts, steigst du entsprechend; schaust du nach unten, sinkst du. Zum Beenden des Fluges kannst du zum Boden gleiten und dort **zweimal die Leertaste** drücken.
+Die Flughaltungen wechseln weich zwischen Schweben, Vorwärts- und Rückwärtsflug sowie Kurven. **Shift ist keine Sinkflug-Taste.**
 
-**Shift ist keine Sinkflug-Taste.** Auch **Strg + W** aktiviert Speedfly nicht zuverlässig; verwende stattdessen **zweimal W und halte beim zweiten Drücken W gedrückt**.
+## 🛡️ Schutz und Landung
 
-Die Flügel animieren sich passend zur Bewegung, etwa beim Schweben, bei Kurven und beim Schnellflug.
+Ausgerüstete Flügel gewähren **8 Rüstungspunkte (4 Rüstungssymbole)** und verhindern Fallschaden, solange sie getragen werden. Sie belegen den Brustslot anstelle eines Brustpanzers. Bei der Landung prüft die Logik Boden und Freiraum. Zusätzliche Reittierherzen bleiben ausgeblendet; normale Herzen, Hunger- und Rüstungsanzeige bleiben erhalten.
+
+## 🧪 Optionale Debug-Logs
+
+Diagnosen sind **standardmäßig ausgeschaltet**. Aktivierung mit `/scriptevent ancient_demon_wings:set debug on`, Deaktivierung mit `/scriptevent ancient_demon_wings:set debug off`. Die Befehle erfordern die Berechtigung für `/scriptevent`.
 
 ## 🪽 Flügelgröße einstellen
 
@@ -69,6 +75,5 @@ Die gewählte Größe wird **pro Spieler gespeichert** und auch bei bereits ausg
 - Flugsteuerung und Animationen funktionieren mit dem ausgerüsteten Flügel-Item; es ist kein zweites Flug-Item erforderlich.
 - Wenn die Flügel nach einem Update nicht richtig angezeigt werden, prüfe, ob **beide** aktuellen Packs in der Welt aktiviert sind.
 
-[Quellcode und Entwicklung](https://github.com/Lilliput1274/MineCraft_Addons/tree/e5c4ed330368f218379d865cfed1c69d85da6288/Ancient_Demon_Wings)
 
 [⬅️ Zurück zur Add-on-Sammlung](../../README.de.md)

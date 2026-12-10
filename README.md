@@ -44,11 +44,13 @@ Why walk when you can soar through the skies with mighty demon wings? Fly over m
 
 <img src="./Releases/Ancient_Demon_Wings/pack_icon.png" alt="Ancient Demon Wings" width="256">
 
-**[⬇️ Ancient Demon Wings v1.8.77 RC03 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)**
+**[⬇️ Ancient Demon Wings v1.8.108 RC04 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.108-rc04/Ancient_Demon_Wings_1.8.108.mcaddon)
 
-![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon?label=Downloads&displayAssetName=false)
+**New in v1.8.108 RC04:** smoother flight transitions, corrected landing and collision detection, 8 armor points, fall-damage protection while equipped and improved HUD behavior.**
 
-**[⬇️ Ancient Demon Wings v1.8.77 RC03 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)**
+![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/ancient-demon-wings-v1.8.108-rc04/Ancient_Demon_Wings_1.8.108.mcaddon?label=Downloads&displayAssetName=false)
+
+**
 
 [Wings, features & installation](./Releases/Ancient_Demon_Wings/README.md)
 

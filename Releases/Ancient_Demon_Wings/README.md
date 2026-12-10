@@ -8,7 +8,7 @@
 
 ## ⬇️ Download
 
-[**Download Ancient Demon Wings v1.8.77 RC03 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.77-rc03/Ancient_Demon_Wings_v1.8.77.mcaddon)
+[**Download Ancient Demon Wings v1.8.108 RC04 (.mcaddon)**](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/ancient-demon-wings-v1.8.108-rc04/Ancient_Demon_Wings_1.8.108.mcaddon)
 
 ## 🎮 Installation and getting started
 
@@ -27,21 +27,27 @@ For existing worlds, activate both updated packs. You may need to replace older 
 
 ## 🕹️ Flight controls (PC / keyboard)
 
-| Key | Action |
+| Key / action | Effect |
 | --- | --- |
-| **Double-tap Space** | Start flying |
-| **W** | Fly in the direction you are looking |
-| **Double-tap W, then hold W** | **Speedflight** – fly significantly faster |
-| **Release W** | Stop speedflight; hover when not moving |
+| **Double-tap Space** | Take off; double-tap again to end flight |
+| **W** | Fly forward in the direction you are looking |
+| **Double-tap W, then keep holding W** | Faster speedflight |
+| **S** | Fly backward |
+| **A / D** | Turn and bank |
+| **Release movement keys** | Hover |
 | **Hold Space** | Ascend |
-| **Look down + W** | Glide toward the ground |
-| **Double-tap Space when landing** | End flight |
+| **Look downward without movement input (about 45–60°)** | Controlled descent; steeper view gives faster descent |
+| **Approach a suitable floor** | Automatic landing when there is enough room to stand |
 
-**Important:** Flight follows your **view direction**. Look up while moving forward to climb or look down to descend. To end flight, glide to the ground and **double-tap Space**.
+Flight animations transition smoothly between hovering, forward and backward flight, and turning. **Shift is not the descent control.**
 
-**Shift does not control descent.** **Ctrl + W** does not reliably trigger speedflight either; use **double-tap W and keep holding W on the second press**.
+## 🛡️ Protection and landing
 
-Wing animations adapt to your movement, including hovering, turning and faster flight.
+Equipped wings grant **8 armor points (4 armor icons)** and prevent fall damage while worn. The wings occupy the chest armor slot instead of a chestplate. Landing includes ground and headroom checks. The extra mount-health HUD is hidden; normal player hearts, hunger and armor remain visible.
+
+## 🧪 Optional debug logs
+
+Diagnostics are **off by default** and can be toggled with `/scriptevent ancient_demon_wings:set debug on` or `/scriptevent ancient_demon_wings:set debug off`. The commands require permission to use `/scriptevent`.
 
 ## 🪽 Change wing size
 
@@ -69,6 +75,5 @@ The selection is **saved for each player** and applies to wings that are already
 - The equipped wings item handles flight controls and animations; no separate flight item is needed.
 - If the wings do not display properly after updating, confirm that **both** current packs are activated in the world.
 
-[Source code and development](https://github.com/Lilliput1274/MineCraft_Addons/tree/e5c4ed330368f218379d865cfed1c69d85da6288/Ancient_Demon_Wings)
 
 [⬅️ Back to the add-on collection](../../README.md)
