@@ -16,9 +16,11 @@ Eine Zugbrücke ist doch viel cooler als eine gewöhnliche Tür! Errichte eine B
 
 <img src="./Releases/Drawbridge/preview.png" alt="Drawbridge – animierte Zugbrücke" width="256">
 
-**[⬇️ Drawbridge 1.0 RC1.1 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)**
+**[⬇️ Drawbridge 0.9.157 RC1.2 herunterladen](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v0.9.157-rc1.2/Drawbridge_0.9.157.mcaddon)**
 
-![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon?label=Downloads&displayAssetName=false)
+**Neu in RC1.2:** Synchronisiertes Scharniergeräusch, Kettengeräusch nur mit Ketten, Animationsaktualisierung außerhalb des Sichtbereichs und zwei stapelbare Kettenhalter pro Brücke.
+
+![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/drawbridge-v0.9.157-rc1.2/Drawbridge_0.9.157.mcaddon?label=Downloads&displayAssetName=false)
 
 [Bilder, Funktionen & Anleitung](./Releases/Drawbridge/README.de.md)
 
