@@ -1,0 +1,39 @@
+name: Publish Drawbridge 0.9.157 RC1.2
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-drawbridge-157.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Validate approved build 995
+        env:
+          ARTIFACT_URL: 'https://sdmntprnortheu.oaiusercontent.com/files/00000000-b854-81f4-b724-08bf3997225d/raw?se=2026-12-11T10%3A43%3A32Z&sp=r&sv=2026-06-06&sr=b&scid=25343881-0524-5b45-a21c-a8b3d3fa2cba&skoid=b32d65cd-c8f1-46fb-90df-c208671889d4&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2026-12-11T07%3A19%3A42Z&ske=2026-12-12T07%3A19%3A42Z&sks=b&skv=2026-06-06&sig=LN3wPx8KnzI5hbZlA/p3PMzsnZi8oiJhzegFumbU%2BgU%3D'
+        run: |
+          python3 - <<'PY'
+          import hashlib,io,json,os,pathlib,urllib.request,zipfile
+          data=urllib.request.urlopen(os.environ['ARTIFACT_URL'],timeout=90).read()
+          assert hashlib.sha256(data).hexdigest()=='ae48ca4eb1a4f15a91891f49c0c1ffd9a18504addf4bdbb7001350bcf4d682e2'
+          with zipfile.ZipFile(io.BytesIO(data)) as z:
+              assert z.testzip() is None
+              assert sorted(z.namelist())==['Drawbridge_BP.mcpack','Drawbridge_RP.mcpack']
+              for name in z.namelist():
+                  with zipfile.ZipFile(io.BytesIO(z.read(name))) as p:
+                      assert p.testzip() is None
+                      assert json.loads(p.read('manifest.json'))['header']['version']==[0,9,157]
+          pathlib.Path('Drawbridge_0.9.157.mcaddon').write_bytes(data)
+          PY
+      - name: Publish tested add-on
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create drawbridge-v0.9.157-rc1.2 Drawbridge_0.9.157.mcaddon --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title 'Drawbridge 0.9.157 RC1.2' --notes-file - <<'NOTES'
+          ## English
+          Approved build #995: synchronized hinge sound, chain sound only with chains, offscreen animation update, two stackable chain mounts per crafted bridge and corrected crafting messages.
+          ## Deutsch
+          Freigegebener Build #995: synchronisiertes Scharniergeräusch, Kettengeräusch nur mit Ketten, Animationsaktualisierung außerhalb des Sichtbereichs, zwei stapelbare Kettenhalter pro Brücke und korrigierte Crafting-Meldungen.
+          NOTES
