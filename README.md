@@ -16,9 +16,11 @@ A drawbridge is much cooler than an ordinary door! Build a bridge to suit your t
 
 <img src="./Releases/Drawbridge/preview.png" alt="Drawbridge – animated drawbridge" width="256">
 
-**[⬇️ Drawbridge 1.0 RC1.1 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)**
+**[⬇️ Drawbridge 0.9.157 RC1.2 download](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v0.9.157-rc1.2/Drawbridge_0.9.157.mcaddon)**
 
-![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon?label=Downloads&displayAssetName=false)
+**New in RC1.2:** Synchronized hinge sound, chain sound only with chains, offscreen animation updates and two stackable chain mounts per bridge.
+
+![Downloads](https://img.shields.io/github/downloads/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/drawbridge-v0.9.157-rc1.2/Drawbridge_0.9.157.mcaddon?label=Downloads&displayAssetName=false)
 
 [Images, features & guide](./Releases/Drawbridge/README.md)
 
