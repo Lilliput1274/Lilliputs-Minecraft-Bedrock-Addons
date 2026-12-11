@@ -8,31 +8,35 @@
 
 | Feature | Details |
 | --- | --- |
-| Current version | **1.0 RC1.1** (Release Candidate) |
-| Minecraft pack version | **1.0.1** for BP and RP |
+| Current version | **0.9.157 RC1.2** (Release Candidate) |
+| Minecraft pack version | **0.9.157** for BP and RP |
 | Sizes | 3/5/7/9 blocks wide × 3/5/7/9/11/13/15/17 blocks long |
-| Material options | **336** generated material definitions in the verified RC build |
+| Material options | Generated material definitions |
 | Controls | Redstone and levers |
 | Highlights | DDUI with live search, optional chains, animated walkable deck |
 
 ## ⬇️ Download
 
-### **[⬇️ Download Drawbridge 1.0 RC1.1 (.mcaddon)](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v1.0.1-rc1.1/Drawbridge_1.0_RC1.1.mcaddon)**
+### **[⬇️ Download Drawbridge 0.9.157 RC1.2 (.mcaddon)](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/download/drawbridge-v0.9.157-rc1.2/Drawbridge_0.9.157.mcaddon)**
 
-**[Public release page and release notes](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/drawbridge-v1.0.1-rc1.1)**
+**[Public release page and release notes](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/drawbridge-v0.9.157-rc1.2)**
 
-- **File:** `Drawbridge_1.0_RC1.1.mcaddon` (BP and RP in one package)
-- **Version:** 1.0 RC1.1 (marked as a *Pre-release*)
-- **Tag:** `drawbridge-v1.0.1-rc1.1`
-- **Source:** successfully verified [master build](https://github.com/Lilliput1274/MineCraft_Addons/actions/runs/45009644650)
+- **File:** `Drawbridge_0.9.157.mcaddon` (BP and RP in one package)
+- **Version:** 0.9.157 RC1.2 (marked as a *Pre-release*)
+- **Tag:** `drawbridge-v0.9.157-rc1.2`
+- **Source:** successfully verified [approved build #995](https://github.com/Lilliput1274/MineCraft_Addons/actions/runs/48761417166)
 
-**RC1.1 includes the in-game-tested hinge fix from 0.9.134.** The bridge deck rests neatly on the anchor at 90°. [Download previous RC1.0](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/drawbridge-v1.0.0-rc1).
+**New in RC1.2:** Synchronized hinge sound, chain sound only with chains, offscreen animation updates and two stackable chain mounts per bridge.
+
+[Previous RC1.1](https://github.com/Lilliput1274/Lilliputs-Minecraft-Bedrock-Addons/releases/tag/drawbridge-v1.0.1-rc1.1)
+
+**The download is public.**
 
 **The download is public.** No GitHub login is required to download from the release page.
 
 ## 🎮 Installation and controls
 
-1. Open `Drawbridge_1.0_RC1.1.mcaddon` with Minecraft **Bedrock Edition**.
+1. Open `Drawbridge_0.9.157.mcaddon` with Minecraft **Bedrock Edition**.
 2. Activate both the **Behavior Pack and Resource Pack** in your world.
 3. Use the drawbridge crafting item in the Creative inventory (German label: “Zugbrücke herstellen”).
 4. In the DDUI, select the anchor material, chain holder (optional), bridge deck material, width and length.
@@ -46,8 +50,8 @@
 
 ## 📚 Full guide
 
-[**Detailed Drawbridge documentation**](https://github.com/Lilliput1274/MineCraft_Addons/blob/master/Drawbridge/README.md) – chain height, redstone, collision protection, debug commands and troubleshooting.
+[**Detailed Drawbridge documentation**](https://github.com/Lilliput1274/MineCraft_Addons/blob/a41eea7793ee7c2cf5b3ebe3d4fb9a61c07d0299/Drawbridge/README.md) – chain height, redstone, collision protection, debug commands and troubleshooting.
 
-[Source for 1.0 RC1.1](https://github.com/Lilliput1274/MineCraft_Addons/tree/master/Drawbridge)
+[Source for 0.9.157 RC1.2](https://github.com/Lilliput1274/MineCraft_Addons/tree/a41eea7793ee7c2cf5b3ebe3d4fb9a61c07d0299/Drawbridge)
 
 [⬅️ Back to the add-on collection](../../README.md)
